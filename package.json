@@ -1,0 +1,64 @@
+{
+  "name": "@bybrave/object-path2",
+  "version": "1.0.0",
+  "description": "Maintained fork of object-path — access/set deep object properties by path, now dual ESM+CJS, 0 dependencies, with built-in TypeScript types",
+  "main": "lib/object-path.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./lib/object-path.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "index.mjs",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:compat": "mocha test/compat.js",
+    "test-types": "tsc --noEmit --strict test/type-declarations.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bybraveHQ/object-path2.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bybraveHQ/object-path2/issues"
+  },
+  "homepage": "https://github.com/bybraveHQ/object-path2#readme",
+  "keywords": [
+    "object",
+    "path",
+    "deep",
+    "access",
+    "get",
+    "set",
+    "property",
+    "dot",
+    "notation",
+    "nested",
+    "value",
+    "key",
+    "typescript",
+    "esm"
+  ],
+  "author": "bybrave (https://github.com/bybraveHQ)",
+  "contributors": [
+    "Mario Casciaro (author of the original object-path)"
+  ],
+  "license": "MIT",
+  "funding": "https://ko-fi.com/bybrave",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "chai": "^4.3.4",
+    "mocha": "^9.1.0",
+    "typescript": "^5.5.0"
+  }
+}
